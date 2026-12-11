@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical &amp; Hospitality Rider · The Pain Theatre</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+@font-face { font-family: "Cinzel"; src: url(fonts/cinzel-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Cinzel"; src: url(fonts/cinzel-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Garamond"; src: url(fonts/garamond-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Garamond"; src: url(fonts/garamond-400i.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Garamond"; src: url(fonts/garamond-600.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+:root { --black: #070506; --blood: #b30006; --bone: #e8e2d4; --ink: #1a1516; --grey: #6b635a; --rule: #d9d2c4; --display: "Cinzel", "Times New Roman", serif; --text: "Garamond", Georgia, serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #2a2526; color: var(--ink); font: 400 12.5pt/1.5 var(--text); }
+.page { max-width: 210mm; margin: 0 auto; background: #fbf9f4; }
+.cover { background: var(--black); color: var(--bone); min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 60px 40px; }
+.cover img { width: 230px; height: 230px; margin-bottom: 44px; }
+.cover h1 { font: 700 34pt/1 var(--display); letter-spacing: .06em; text-transform: uppercase; margin: 0 0 14px; }
+.cover .sub { font: 400 11pt/1.4 var(--display); letter-spacing: .32em; text-transform: uppercase; color: #d21c24; margin-bottom: 30px; }
+.cover .tag { font-style: italic; font-size: 14pt; margin-bottom: 44px; }
+.cover .meta { border-top: 1px solid rgba(232,226,212,.25); padding-top: 22px; font: 400 9pt/2 var(--display); letter-spacing: .2em; text-transform: uppercase; color: #a39a8d; }
+.content { padding: 44px 50px 50px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--black); padding-bottom: 10px; margin-bottom: 26px; font: 400 8pt/1 var(--display); letter-spacing: .22em; text-transform: uppercase; color: var(--grey); }
+.head b { font-size: 11pt; color: var(--black); letter-spacing: .12em; }
+h2 { font: 700 14pt/1.2 var(--display); letter-spacing: .1em; text-transform: uppercase; margin: 30px 0 10px; color: var(--black); }
+h2:first-of-type { margin-top: 0; }
+p { margin: 0 0 9px; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; font-size: 11.5pt; }
+th { text-align: left; background: var(--black); color: var(--bone); font: 400 8pt/1.2 var(--display); letter-spacing: .18em; text-transform: uppercase; padding: 9px 12px; }
+td { padding: 9px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td:first-child { width: 34%; font-weight: 600; }
+.tbc { color: var(--blood); font-style: italic; }
+.draft { background: #fff4f4; border-left: 4px solid var(--blood); padding: 14px 18px; margin: 0 0 26px; font-size: 11.5pt; }
+.draft strong { color: var(--blood); }
+.note { background: #f1ede3; border-left: 4px solid var(--black); padding: 12px 18px; margin: 14px 0; font-size: 11.5pt; }
+.contact { margin-top: 34px; border-top: 2px solid var(--black); padding-top: 18px; }
+.contact a { color: var(--blood); }
+.print { position: fixed; right: 22px; bottom: 22px; background: var(--blood); color: #fff; border: 0; padding: 13px 26px; font: 700 9.5pt/1 var(--display); letter-spacing: .2em; text-transform: uppercase; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.4); }
+.print:hover { background: #d21c24; }
+.back { position: fixed; left: 22px; bottom: 22px; color: var(--bone); background: var(--black); border: 1px solid rgba(232,226,212,.4); padding: 12px 20px; font: 400 9pt/1 var(--display); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; }
+@media (max-width: 700px) { .content { padding: 28px 20px 90px; } td:first-child { width: 42%; } }
+@media print {
+  @page { size: A4; margin: 0; }
+  body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .print, .back { display: none; }
+  .cover { min-height: 297mm; page-break-after: always; }
+  .content { padding: 18mm 18mm; }
+  h2 { page-break-after: avoid; } table, .note { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<a class="back" href="./#press">← Back</a>
+<button class="print" type="button" onclick="window.print()">Print / save as PDF</button>
+
+<div class="page cover">
+  <img src="img/emblem.png" alt="The Pain Theatre" width="520" height="520">
+  <h1>The Pain Theatre</h1>
+  <div class="sub">Technical &amp; Hospitality Rider</div>
+  <div class="tag">The spectacle of letting go</div>
+  <div class="meta">Draft · December 2026<br>info@thepaintheatre.com · thepaintheatre.com</div>
+</div>
+
+<div class="page content">
+  <div class="head"><b>The Pain Theatre</b><span>Technical &amp; Hospitality Rider · Draft</span></div>
+
+  <div class="draft"><strong>Draft.</strong> This document shows the structure of the rider. Every line marked <span class="tbc">to be confirmed</span> still needs the crew's own figures. Nothing here is binding until the crew has filled it in.</div>
+
+  <h2>About the act</h2>
+  <p>The Pain Theatre is an on &amp; offstage variety performance crew involving body art, directed by Yosse Moonen. Acts are performed as rituals and can include needles, hooks, blood and body suspension.</p>
+  <table>
+    <tr><th>Item</th><th>Details</th></tr>
+    <tr><td>Formats</td><td>Performances on stage; off-stage concepts the audience can join or watch; a booth at the event.</td></tr>
+    <tr><td>Length of a stage act</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Crew on the road</td><td class="tbc">To be confirmed (performers, rigger, backstage)</td></tr>
+    <tr><td>Audience</td><td>Content includes blood and piercing. Age limit and warning signs: <span class="tbc">to be confirmed</span></td></tr>
+  </table>
+
+  <h2>Stage &amp; rigging</h2>
+  <div class="note">Suspension acts hang a person from the venue's structure. The rigging point is checked together with the venue's technician before every show.</div>
+  <table>
+    <tr><th>Item</th><th>Requirement</th></tr>
+    <tr><td>Stage size</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Clear height</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Rigging point &amp; load rating</td><td class="tbc">To be confirmed by the crew's rigger</td></tr>
+    <tr><td>Floor</td><td class="tbc">To be confirmed (wipeable surface, protection)</td></tr>
+    <tr><td>Fire on stage</td><td class="tbc">To be confirmed per show (only with a fire team and the venue's permission)</td></tr>
+  </table>
+
+  <h2>Sound &amp; light</h2>
+  <table>
+    <tr><th>Item</th><th>Requirement</th></tr>
+    <tr><td>Playback</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Microphones</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Light</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Technician from the venue</td><td class="tbc">To be confirmed</td></tr>
+  </table>
+
+  <h2>Hygiene &amp; safety</h2>
+  <table>
+    <tr><th>Item</th><th>Requirement</th></tr>
+    <tr><td>Preparation area</td><td class="tbc">To be confirmed (clean, closed space near the stage)</td></tr>
+    <tr><td>Running water</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Sharps &amp; waste</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>First aid on site</td><td class="tbc">To be confirmed</td></tr>
+  </table>
+
+  <h2>Schedule</h2>
+  <table>
+    <tr><th>Item</th><th>Time needed</th></tr>
+    <tr><td>Load-in &amp; set-up</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Rigging check</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Changeover &amp; clean-up after the act</td><td class="tbc">To be confirmed</td></tr>
+  </table>
+
+  <h2>Backstage &amp; hospitality</h2>
+  <table>
+    <tr><th>Item</th><th>Requirement</th></tr>
+    <tr><td>Dressing room</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Food &amp; drinks</td><td class="tbc">To be confirmed (diets, allergies)</td></tr>
+    <tr><td>Parking &amp; access</td><td class="tbc">To be confirmed</td></tr>
+    <tr><td>Overnight stay</td><td class="tbc">To be confirmed</td></tr>
+  </table>
+
+  <h2>Photo, video &amp; fees</h2>
+  <table>
+    <tr><th>Item</th><th>Details</th></tr>
+    <tr><td>Photography by the organiser</td><td class="tbc">To be confirmed (credits, approval before publishing)</td></tr>
+    <tr><td>Fee &amp; travel costs</td><td class="tbc">On request</td></tr>
+    <tr><td>Cancellation</td><td class="tbc">To be confirmed</td></tr>
+  </table>
+
+  <div class="contact">
+    <h2>Contact</h2>
+    <p>Booking and technical questions: <a href="mailto:info@thepaintheatre.com">info@thepaintheatre.com</a></p>
+    <p>Instagram: @the.pain.theatre</p>
+  </div>
+</div>
+</body>
+</html>
